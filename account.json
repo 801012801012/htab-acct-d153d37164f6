@@ -1,9 +1,1 @@
-{
- "h": "d153d37164f6",
- "plan": "M",
- "exp": 1799588168377,
- "code": "HTAB-GOLD-MF7ME-PFSKA-HJTVH-ED7EX",
- "payload": "MF7MEPFSKA",
- "at": 1796996168377,
- "dev": "TEST"
-}
+{"h": "d153d37164f6", "salt": "92c35bdc439d6fb5b0c6bb348f829b55", "it": 12000, "ph": "f5beb52f3fc1ec8712f6fddc1591ac24321a95a7fa224577966bc238059769e2", "codeEnc": "59f1cd78e95f48783b5f96d8119b41bdbc10089e12a3b83b355e53940aecf52049", "plan": "M", "exp": 1799589797140, "at": 1796997797140}
